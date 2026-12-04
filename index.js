@@ -5,7 +5,7 @@ const testPoints = Number(prompt('Вкажіть скільки балів ви 
 // } else {
 //   console.log("Failed")
 // }
-testPoints > 60 ? console.log('Passed') : console.log('Failed');
+testPoints >= 60 ? console.log('Passed') : console.log('Failed');
 
 const choice = Number(prompt('Оберіть номер напою: 1-4'));
 
@@ -65,7 +65,7 @@ console.log(count);
 
 function calculatePrice(price, quantity) {
   const total = price * quantity;
-  console.log(`Ціна: ${price}, кількість: ${quantity}, загальна вартість: ${total}`);
+  console.log(total);
 }
 
 calculatePrice(100, 3);
